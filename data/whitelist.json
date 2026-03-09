@@ -1,0 +1,9 @@
+{
+  "allowedContracts": [
+    {
+      "chainId": 1,
+      "address": "0x87870Bca3F3fD6335C3F3EDe9C49eD3D41eC8C4",
+      "label": "Aave V3 Pool (Ethereum)"
+    }
+  ]
+}

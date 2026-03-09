@@ -1,0 +1,33 @@
+{
+  "name": "omniyield",
+  "version": "1.0.0",
+  "description": "OmniYield Agent",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jhy-3/OmniYield.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jhy-3/OmniYield/issues"
+  },
+  "homepage": "https://github.com/jhy-3/OmniYield#readme",
+  "dependencies": {
+    "@lifi/sdk": "^3.15.7",
+    "@types/node": "^25.3.3",
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "ethers": "^6.16.0",
+    "graphql-request": "^7.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
